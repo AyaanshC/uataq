@@ -604,8 +604,6 @@ class LGR_UGGA_File(filesystem.DataFile):
     -------
     get_meta(path)
         Get meta data from UGGA file.
-    get_serial(path)
-        Get serial number of UGGA from file.
     get_files(SID, instrument='lgr_ugga', lvl='raw', time_range=None)
         Get list of UGGA files for a given site.
     parse()
